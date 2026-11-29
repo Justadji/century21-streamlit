@@ -1,0 +1,416 @@
+{
+  "source": "century21.com",
+  "urls": {
+    "Santa Clara | condos": "https://www.century21.com/homes/list/city/ca/santa-clara/condos",
+    "Santa Clara | townhouses": "https://www.century21.com/homes/list/city/ca/santa-clara/townhouses",
+    "San Jose | condos": "https://www.century21.com/homes/list/city/ca/san-jose/condos",
+    "San Jose | townhouses": "https://www.century21.com/homes/list/city/ca/san-jose/townhouses",
+    "Sunnyvale | condos": "https://www.century21.com/homes/list/city/ca/sunnyvale/condos",
+    "Sunnyvale | townhouses": "https://www.century21.com/homes/list/city/ca/sunnyvale/townhouses",
+    "Cupertino | condos": "https://www.century21.com/homes/list/city/ca/cupertino/condos",
+    "Cupertino | townhouses": "https://www.century21.com/homes/list/city/ca/cupertino/townhouses",
+    "Campbell | condos": "https://www.century21.com/homes/list/city/ca/campbell/condos",
+    "Campbell | townhouses": "https://www.century21.com/homes/list/city/ca/campbell/townhouses",
+    "Milpitas | condos": "https://www.century21.com/homes/list/city/ca/milpitas/condos",
+    "Milpitas | townhouses": "https://www.century21.com/homes/list/city/ca/milpitas/townhouses",
+    "San Jose | condos | 95008": "https://www.century21.com/homes/list/zip/ca/95008/condos",
+    "San Jose | condos | 95110": "https://www.century21.com/homes/list/zip/ca/95110/condos",
+    "San Jose | condos | 95111": "https://www.century21.com/homes/list/zip/ca/95111/condos",
+    "San Jose | condos | 95112": "https://www.century21.com/homes/list/zip/ca/95112/condos",
+    "San Jose | condos | 95113": "https://www.century21.com/homes/list/zip/ca/95113/condos",
+    "San Jose | condos | 95116": "https://www.century21.com/homes/list/zip/ca/95116/condos",
+    "San Jose | condos | 95117": "https://www.century21.com/homes/list/zip/ca/95117/condos",
+    "San Jose | condos | 95118": "https://www.century21.com/homes/list/zip/ca/95118/condos",
+    "San Jose | condos | 95119": "https://www.century21.com/homes/list/zip/ca/95119/condos",
+    "San Jose | condos | 95121": "https://www.century21.com/homes/list/zip/ca/95121/condos",
+    "San Jose | condos | 95122": "https://www.century21.com/homes/list/zip/ca/95122/condos",
+    "San Jose | condos | 95123": "https://www.century21.com/homes/list/zip/ca/95123/condos",
+    "San Jose | condos | 95124": "https://www.century21.com/homes/list/zip/ca/95124/condos",
+    "San Jose | condos | 95125": "https://www.century21.com/homes/list/zip/ca/95125/condos",
+    "San Jose | condos | 95126": "https://www.century21.com/homes/list/zip/ca/95126/condos",
+    "San Jose | condos | 95127": "https://www.century21.com/homes/list/zip/ca/95127/condos",
+    "San Jose | condos | 95128": "https://www.century21.com/homes/list/zip/ca/95128/condos",
+    "San Jose | condos | 95129": "https://www.century21.com/homes/list/zip/ca/95129/condos",
+    "San Jose | condos | 95131": "https://www.century21.com/homes/list/zip/ca/95131/condos",
+    "San Jose | condos | 95132": "https://www.century21.com/homes/list/zip/ca/95132/condos",
+    "San Jose | condos | 95133": "https://www.century21.com/homes/list/zip/ca/95133/condos",
+    "San Jose | condos | 95135": "https://www.century21.com/homes/list/zip/ca/95135/condos",
+    "San Jose | condos | 95136": "https://www.century21.com/homes/list/zip/ca/95136/condos",
+    "San Jose | condos | 95138": "https://www.century21.com/homes/list/zip/ca/95138/condos",
+    "San Jose | condos | 95139": "https://www.century21.com/homes/list/zip/ca/95139/condos",
+    "San Jose | condos | 95148": "https://www.century21.com/homes/list/zip/ca/95148/condos"
+  },
+  "parametres": {
+    "max_pages": 5,
+    "max_scrolls": 15,
+    "pause_s": 2
+  },
+  "controle_collecte": {
+    "Santa Clara | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 38,
+      "pages": 1,
+      "cartes": 38,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Santa Clara | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 24,
+      "pages": 1,
+      "cartes": 24,
+      "source": "site",
+      "plafond_site": false
+    },
+    "San Jose | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 370,
+      "pages": 1,
+      "cartes": 300,
+      "source": "site",
+      "plafond_site": true
+    },
+    "San Jose | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 168,
+      "pages": 1,
+      "cartes": 168,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Sunnyvale | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 30,
+      "pages": 1,
+      "cartes": 30,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Sunnyvale | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 32,
+      "pages": 1,
+      "cartes": 32,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Cupertino | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 8,
+      "pages": 1,
+      "cartes": 8,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Cupertino | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 8,
+      "pages": 1,
+      "cartes": 8,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Campbell | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 18,
+      "pages": 1,
+      "cartes": 18,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Campbell | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 46,
+      "pages": 1,
+      "cartes": 46,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Milpitas | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 29,
+      "pages": 1,
+      "cartes": 29,
+      "source": "site",
+      "plafond_site": false
+    },
+    "Milpitas | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 39,
+      "pages": 1,
+      "cartes": 39,
+      "source": "site",
+      "plafond_site": false
+    },
+    "San Jose | condos | 95008": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 17,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 17,
+      "source": "site"
+    },
+    "San Jose | condos | 95110": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 47,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 47,
+      "source": "site"
+    },
+    "San Jose | condos | 95111": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 12,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 12,
+      "source": "site"
+    },
+    "San Jose | condos | 95112": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 24,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 24,
+      "source": "site"
+    },
+    "San Jose | condos | 95113": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 7,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 7,
+      "source": "site"
+    },
+    "San Jose | condos | 95116": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 9,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 9,
+      "source": "site"
+    },
+    "San Jose | condos | 95117": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 13,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 13,
+      "source": "site"
+    },
+    "San Jose | condos | 95118": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "San Jose | condos | 95119": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 9,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 9,
+      "source": "site"
+    },
+    "San Jose | condos | 95121": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 4,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 4,
+      "source": "site"
+    },
+    "San Jose | condos | 95122": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 9,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 9,
+      "source": "site"
+    },
+    "San Jose | condos | 95123": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 34,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 34,
+      "source": "site"
+    },
+    "San Jose | condos | 95124": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 9,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 9,
+      "source": "site"
+    },
+    "San Jose | condos | 95125": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 13,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 13,
+      "source": "site"
+    },
+    "San Jose | condos | 95126": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 31,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 31,
+      "source": "site"
+    },
+    "San Jose | condos | 95127": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 8,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 8,
+      "source": "site"
+    },
+    "San Jose | condos | 95128": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "San Jose | condos | 95129": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 8,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 8,
+      "source": "site"
+    },
+    "San Jose | condos | 95131": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "San Jose | condos | 95132": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 3,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 3,
+      "source": "site"
+    },
+    "San Jose | condos | 95133": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 13,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 13,
+      "source": "site"
+    },
+    "San Jose | condos | 95135": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 50,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 50,
+      "source": "site"
+    },
+    "San Jose | condos | 95136": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 23,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 23,
+      "source": "site"
+    },
+    "San Jose | condos | 95138": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 7,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 7,
+      "source": "site"
+    },
+    "San Jose | condos | 95139": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 1,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 1,
+      "source": "site"
+    },
+    "San Jose | condos | 95148": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 2,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 2,
+      "source": "site"
+    }
+  },
+  "collecte_utc": "2026-11-29T16:31:03.698074+00:00",
+  "nettoyage_utc": "2026-11-29T16:31:14.097419+00:00",
+  "journal": {
+    "cartes_extraites": 1123,
+    "cartes_par_source": {
+      "Campbell | condos": 18,
+      "Campbell | townhouses": 46,
+      "Cupertino | condos": 8,
+      "Cupertino | townhouses": 8,
+      "Milpitas | condos": 29,
+      "Milpitas | townhouses": 39,
+      "San Jose | condos": 683,
+      "San Jose | townhouses": 168,
+      "Santa Clara | condos": 38,
+      "Santa Clara | townhouses": 24,
+      "Sunnyvale | condos": 30,
+      "Sunnyvale | townhouses": 32
+    },
+    "apres_dedoublonnage": 803,
+    "apres_retrait_parcelles_et_sans_prix": 803,
+    "apres_retrait_hors_zone": 797,
+    "apres_retrait_prix_aberrants": 795
+  },
+  "lignes": 795
+}

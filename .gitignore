@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+sorties_c21/cache/
+*_rendu.html
+.streamlit/secrets.toml
