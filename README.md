@@ -12,7 +12,7 @@ streamlit run app.py
 ## Déployer sur Streamlit Community Cloud
 1. Pousser ce dossier sur un dépôt GitHub (tous les fichiers, y compris le dossier caché `.streamlit/`).
 2. Sur https://share.streamlit.io : *Create app* → *Yup, I have an app* → dépôt, branche `main`, fichier `app.py`.
-3. *Advanced settings* → **Python 3.12** (numpy 1.26.4 n'existe pas pour les versions plus récentes).
+3. *Advanced settings* → Python 3.12 conseillé (testé aussi sous 3.13 et 3.14).
 4. *Deploy*.
 
 ## Structure

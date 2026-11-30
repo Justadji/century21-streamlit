@@ -13,13 +13,14 @@ ui.entete("Méthodologie de l'étude et limites des résultats")
 
 ETAPES = [
     ("1. Collecte", "emeraude", [
-        f"{projet.n_listes} listes de résultats de century21.com (6 villes × condos et townhouses, plus des codes postaux de San Jose).",
+        f"{projet.n_listes} listes de résultats de century21.com ({len(projet.villes_cibles)} villes × condos et townhouses"
+        + (f", plus des codes postaux de {', '.join(projet.villes_completees)})." if projet.villes_completees else ")."),
         "Selenium pour le rendu JavaScript, défilement jusqu'à stabilité, pagination, cache du HTML rendu.",
         f"{ui.fr_entier(j.get('cartes_extraites', 0))} cartes extraites le {projet.date_collecte}.",
     ]),
     ("2. Nettoyage", "indigo", [
         "Dédoublonnage par numéro MLS (à défaut, URL de la fiche).",
-        "Retrait des parcelles, des annonces sans prix et hors des six villes.",
+        f"Retrait des parcelles, des annonces sans prix et hors des {projet.villes_texte}.",
         f"Prix aberrants écartés par règle métier : {ui.fr_entier(len(d))} annonces retenues.",
     ]),
     ("3. Variables", "ambre", [
@@ -65,9 +66,11 @@ st.subheader("Limites", anchor=False)
 limites = [
     ("Prix demandés", "Ce sont les prix affichés par les vendeurs, pas les prix de vente ; une partie des annonces sont « Pending »."),
     ("Instantané", f"Les données décrivent le marché au {projet.date_collecte}. Le modèle vieillit avec le marché."),
-    ("Échantillon déséquilibré", "San Jose domine l'échantillon ; Cupertino ne compte que quelques annonces."),
+    ("Échantillon déséquilibré",
+     f"{d.city.value_counts().index[0]} domine l'échantillon ({ui.fr_entier(d.city.value_counts().iloc[0])} annonces sur "
+     f"{ui.fr_entier(len(d))}) ; {projet.ville_la_moins_fournie[0]} n'en compte que {ui.fr_entier(projet.ville_la_moins_fournie[1])}."),
     ("Variables absentes", "Étage, année de construction, état, charges de copropriété et parking ne figurent pas sur les cartes."),
-    ("Domaine de validité", "Six villes, deux types de bien et les plages de surfaces observées ; hors de ce cadre, l'estimation est peu fiable."),
+    ("Domaine de validité", f"{projet.villes_texte.capitalize()}, deux types de bien et les plages de surfaces observées ; hors de ce cadre, l'estimation est peu fiable."),
     ("Fragilité du scraping", "Une modification de la structure HTML du site obligerait à mettre à jour les sélecteurs."),
 ]
 tons = ["emeraude", "indigo", "ambre", "rose", "emeraude", "indigo"]

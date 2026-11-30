@@ -1,4 +1,7 @@
 """Éléments d'interface partagés : style, chargement des fichiers, formats français, calculs et graphiques Plotly.
+
+Même organisation que l'application du projet Web Mining (IMDB), avec une palette « émeraude et ambre » : bandeau de titre,
+cartes d'indicateurs colorées, cartes blanches à liseré et commentaire repliable en bas de chaque page.
 """
 from __future__ import annotations
 
@@ -13,11 +16,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # --- Paramètres à adapter ---------------------------------------------------------------------------
-MEMBRES = [
+MEMBRES = [  # (nom, rôle, initiales, couleur de l'avatar) : ajouter les autres membres du groupe si besoin
     ("NGANONGO Juste Adji", "", "NJ", "#065F46"),
 ]
-ENCADRANT = "Dr TCHAGNA"
-COURS = "Web Scrapping"
+ENCADRANT = "Dr TCHAGNA"   # laisser "" pour ne pas l'afficher
+COURS = "Web Mining"
 DATE_PROJET = "novembre 2026"
 
 # --- Charte ----------------------------------------------------------------------------------------
@@ -170,6 +173,15 @@ def _charger_json(nom: str):
     return json.loads(p.read_text(encoding="utf-8")) if p else None
 
 
+_LETTRES = ["zéro", "une", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze",
+            "treize", "quatorze", "quinze", "seize", "dix-sept", "dix-huit", "dix-neuf", "vingt"]
+
+
+def en_lettres(n: int) -> str:
+    """Nombre en toutes lettres jusqu'à vingt (au féminin pour « une ville »), en chiffres au-delà."""
+    return _LETTRES[n] if 0 <= n < len(_LETTRES) else fr_entier(n)
+
+
 class Projet:
     """Tous les fichiers du projet, chargés une seule fois."""
 
@@ -191,6 +203,35 @@ class Projet:
     @property
     def n_listes(self) -> int:
         return len(self.stats_collecte) or len(self.manifest.get("urls", {}))
+
+    def _listes(self) -> list[list[str]]:
+        return [k.split(" | ") for k in (self.stats_collecte or self.manifest.get("urls", {}))]
+
+    @property
+    def villes_cibles(self) -> list[str]:
+        """Villes demandées à la collecte (clés « ville | type »), à défaut celles des données."""
+        villes = sorted({k[0] for k in self._listes() if len(k) == 2})
+        return villes or sorted(self.donnees.city.dropna().unique())
+
+    @property
+    def villes_completees(self) -> list[str]:
+        """Villes dont la liste a été complétée par code postal (liste plafonnée par le site)."""
+        return sorted({k[0] for k in self._listes() if len(k) == 3})
+
+    @property
+    def n_types(self) -> int:
+        return len({k[1] for k in self._listes() if len(k) >= 2}) or self.donnees.property_type.nunique()
+
+    @property
+    def villes_texte(self) -> str:
+        """« six villes », « quinze villes »… pour les phrases de l'application."""
+        n = len(self.villes_cibles)
+        return f"{en_lettres(n)} ville{'s' if n > 1 else ''}"
+
+    @property
+    def ville_la_moins_fournie(self) -> tuple[str, int]:
+        n = self.donnees.city.value_counts()
+        return n.index[-1], int(n.iloc[-1])
 
 
 def charger() -> Projet:

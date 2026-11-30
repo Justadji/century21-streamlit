@@ -61,8 +61,8 @@ st.html(
     '<div class="contexte">'
     f"Cette application a été réalisée dans le cadre du cours de {escape(ui.COURS)}{escape(encadrement)}, à l'Institut "
     f"Sous-régional de Statistique et d'Économie Appliquée (ISSEA) de Yaoundé, en {escape(ui.DATE_PROJET)}. Les annonces "
-    "d'appartements (condos et townhouses) publiées sur le site century21.com ont été collectées automatiquement dans six villes "
-    f"de la Silicon Valley : {escape(', '.join(d.city.value_counts().index))}. Le site étant construit en JavaScript, la collecte "
+    "d'appartements (condos et townhouses) publiées sur le site century21.com ont été collectées automatiquement dans "
+    f"{projet.villes_texte} de la Silicon Valley : {escape(', '.join(d.city.value_counts().index))}. Le site étant construit en JavaScript, la collecte "
     f"utilise un navigateur piloté par Selenium. Après nettoyage, {ui.fr_entier(len(d))} annonces ont servi à décrire le marché "
     "et à entraîner un modèle qui estime le prix demandé d'un appartement à partir de sa surface, de ses pièces, de son code "
     "postal et de son type."

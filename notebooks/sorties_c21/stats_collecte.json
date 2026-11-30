@@ -340,5 +340,171 @@
     "pages": 1,
     "cartes": 2,
     "source": "site"
+  },
+  "Mountain View | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 36,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 36,
+    "source": "site"
+  },
+  "Mountain View | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 24,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 24,
+    "source": "site"
+  },
+  "Palo Alto | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 18,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 18,
+    "source": "site"
+  },
+  "Palo Alto | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Los Altos | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 12,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 12,
+    "source": "site"
+  },
+  "Los Altos | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 4,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 4,
+    "source": "site"
+  },
+  "Los Gatos | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 15,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 15,
+    "source": "site"
+  },
+  "Los Gatos | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Saratoga | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 5,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 5,
+    "source": "site"
+  },
+  "Saratoga | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Morgan Hill | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 13,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 13,
+    "source": "site"
+  },
+  "Morgan Hill | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 29,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 29,
+    "source": "site"
+  },
+  "Gilroy | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 5,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 5,
+    "source": "site"
+  },
+  "Gilroy | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 2,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 2,
+    "source": "site"
+  },
+  "Los Altos Hills | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Los Altos Hills | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Monte Sereno | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Monte Sereno | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
   }
 }

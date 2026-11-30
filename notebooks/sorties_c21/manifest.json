@@ -13,6 +13,24 @@
     "Campbell | townhouses": "https://www.century21.com/homes/list/city/ca/campbell/townhouses",
     "Milpitas | condos": "https://www.century21.com/homes/list/city/ca/milpitas/condos",
     "Milpitas | townhouses": "https://www.century21.com/homes/list/city/ca/milpitas/townhouses",
+    "Mountain View | condos": "https://www.century21.com/homes/list/city/ca/mountain-view/condos",
+    "Mountain View | townhouses": "https://www.century21.com/homes/list/city/ca/mountain-view/townhouses",
+    "Palo Alto | condos": "https://www.century21.com/homes/list/city/ca/palo-alto/condos",
+    "Palo Alto | townhouses": "https://www.century21.com/homes/list/city/ca/palo-alto/townhouses",
+    "Los Altos | condos": "https://www.century21.com/homes/list/city/ca/los-altos/condos",
+    "Los Altos | townhouses": "https://www.century21.com/homes/list/city/ca/los-altos/townhouses",
+    "Los Gatos | condos": "https://www.century21.com/homes/list/city/ca/los-gatos/condos",
+    "Los Gatos | townhouses": "https://www.century21.com/homes/list/city/ca/los-gatos/townhouses",
+    "Saratoga | condos": "https://www.century21.com/homes/list/city/ca/saratoga/condos",
+    "Saratoga | townhouses": "https://www.century21.com/homes/list/city/ca/saratoga/townhouses",
+    "Morgan Hill | condos": "https://www.century21.com/homes/list/city/ca/morgan-hill/condos",
+    "Morgan Hill | townhouses": "https://www.century21.com/homes/list/city/ca/morgan-hill/townhouses",
+    "Gilroy | condos": "https://www.century21.com/homes/list/city/ca/gilroy/condos",
+    "Gilroy | townhouses": "https://www.century21.com/homes/list/city/ca/gilroy/townhouses",
+    "Los Altos Hills | condos": "https://www.century21.com/homes/list/city/ca/los-altos-hills/condos",
+    "Los Altos Hills | townhouses": "https://www.century21.com/homes/list/city/ca/los-altos-hills/townhouses",
+    "Monte Sereno | condos": "https://www.century21.com/homes/list/city/ca/monte-sereno/condos",
+    "Monte Sereno | townhouses": "https://www.century21.com/homes/list/city/ca/monte-sereno/townhouses",
     "San Jose | condos | 95008": "https://www.century21.com/homes/list/zip/ca/95008/condos",
     "San Jose | condos | 95110": "https://www.century21.com/homes/list/zip/ca/95110/condos",
     "San Jose | condos | 95111": "https://www.century21.com/homes/list/zip/ca/95111/condos",
@@ -387,30 +405,210 @@
       "pages": 1,
       "cartes": 2,
       "source": "site"
+    },
+    "Mountain View | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 36,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 36,
+      "source": "site"
+    },
+    "Mountain View | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 24,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 24,
+      "source": "site"
+    },
+    "Palo Alto | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 18,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 18,
+      "source": "site"
+    },
+    "Palo Alto | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "Los Altos | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 12,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 12,
+      "source": "site"
+    },
+    "Los Altos | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 4,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 4,
+      "source": "site"
+    },
+    "Los Gatos | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 15,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 15,
+      "source": "site"
+    },
+    "Los Gatos | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "Saratoga | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 5,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 5,
+      "source": "site"
+    },
+    "Saratoga | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 10,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 10,
+      "source": "site"
+    },
+    "Morgan Hill | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 13,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 13,
+      "source": "site"
+    },
+    "Morgan Hill | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 29,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 29,
+      "source": "site"
+    },
+    "Gilroy | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 5,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 5,
+      "source": "site"
+    },
+    "Gilroy | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": 2,
+      "plafond_site": false,
+      "pages": 1,
+      "cartes": 2,
+      "source": "site"
+    },
+    "Los Altos Hills | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": null,
+      "plafond_site": false,
+      "erreur": "aucune carte \u00e0 la page 1",
+      "pages": 0,
+      "cartes": 0,
+      "source": "site"
+    },
+    "Los Altos Hills | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": null,
+      "plafond_site": false,
+      "erreur": "aucune carte \u00e0 la page 1",
+      "pages": 0,
+      "cartes": 0,
+      "source": "site"
+    },
+    "Monte Sereno | condos": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": null,
+      "plafond_site": false,
+      "erreur": "aucune carte \u00e0 la page 1",
+      "pages": 0,
+      "cartes": 0,
+      "source": "site"
+    },
+    "Monte Sereno | townhouses": {
+      "plafond_defilement": false,
+      "plafond_pages": false,
+      "total_declare": null,
+      "plafond_site": false,
+      "erreur": "aucune carte \u00e0 la page 1",
+      "pages": 0,
+      "cartes": 0,
+      "source": "site"
     }
   },
-  "collecte_utc": "2026-11-29T16:31:03.698074+00:00",
-  "nettoyage_utc": "2026-11-29T16:31:14.097419+00:00",
+  "collecte_utc": "2026-11-30T10:16:27.028601+00:00",
+  "nettoyage_utc": "2026-11-30T10:19:15.565203+00:00",
   "journal": {
-    "cartes_extraites": 1123,
+    "cartes_extraites": 1316,
     "cartes_par_source": {
       "Campbell | condos": 18,
       "Campbell | townhouses": 46,
       "Cupertino | condos": 8,
       "Cupertino | townhouses": 8,
+      "Gilroy | condos": 5,
+      "Gilroy | townhouses": 2,
+      "Los Altos | condos": 12,
+      "Los Altos | townhouses": 4,
+      "Los Gatos | condos": 15,
+      "Los Gatos | townhouses": 10,
       "Milpitas | condos": 29,
       "Milpitas | townhouses": 39,
+      "Morgan Hill | condos": 13,
+      "Morgan Hill | townhouses": 29,
+      "Mountain View | condos": 36,
+      "Mountain View | townhouses": 24,
+      "Palo Alto | condos": 18,
+      "Palo Alto | townhouses": 10,
       "San Jose | condos": 683,
       "San Jose | townhouses": 168,
       "Santa Clara | condos": 38,
       "Santa Clara | townhouses": 24,
+      "Saratoga | condos": 5,
+      "Saratoga | townhouses": 10,
       "Sunnyvale | condos": 30,
       "Sunnyvale | townhouses": 32
     },
-    "apres_dedoublonnage": 803,
-    "apres_retrait_parcelles_et_sans_prix": 803,
-    "apres_retrait_hors_zone": 797,
-    "apres_retrait_prix_aberrants": 795
+    "apres_dedoublonnage": 995,
+    "apres_retrait_parcelles_et_sans_prix": 995,
+    "apres_retrait_hors_zone": 990,
+    "apres_retrait_prix_aberrants": 984
   },
-  "lignes": 795
+  "lignes": 984
 }

@@ -14,7 +14,7 @@ params = projet.manifest.get("parametres", {})
 ui.entete("Collecte automatique des annonces sur century21.com")
 
 ui.indicateurs([
-    ("Listes parcourues", ui.fr_entier(projet.n_listes), "emeraude", "6 villes × 2 types, plus des codes postaux"),
+    ("Listes parcourues", ui.fr_entier(projet.n_listes), "emeraude", f"{len(projet.villes_cibles)} villes × {projet.n_types} types, plus des codes postaux"),
     ("Cartes extraites", ui.fr_entier(j.get("cartes_extraites", 0)), "ambre", "avant dédoublonnage"),
     ("Annonces retenues", ui.fr_entier(j.get("apres_retrait_prix_aberrants", len(projet.donnees))), "indigo"),
     ("Pause entre deux actions", f"{params.get('pause_s', '–')} s", "rose",
@@ -57,9 +57,20 @@ if j.get("cartes_par_source"):
         ui.afficher(ui.barres_groupees_types(cps.sort_values("city"), "city", "cartes", "Cartes extraites (avant dédoublonnage)",
                                              "", horizontal=True, hauteur=380), "sources")
 
+def record_prix_sqft() -> str:
+    """Phrase sur la plus forte valeur de prix/sq ft écartée, calculée sur les données brutes."""
+    if projet.brut is None or not {"price", "sqft"} <= set(projet.brut.columns):
+        return ""
+    v = (projet.brut.price / projet.brut.sqft).dropna().drop_duplicates().nlargest(2)
+    if len(v) < 2 or v.iloc[0] <= 2000:
+        return ""
+    return (f" La plus forte valeur écartée atteignait {ui.fr_entier(v.iloc[0])} $/sq ft, "
+            f"{ui.fr_nombre(v.iloc[0] / v.iloc[1], 1)} fois la suivante.")
+
+
 etapes = [("Cartes extraites", "cartes_extraites"), ("Après dédoublonnage", "apres_dedoublonnage"),
           ("Sans parcelle ni prix manquant", "apres_retrait_parcelles_et_sans_prix"),
-          ("Dans les six villes", "apres_retrait_hors_zone"), ("Sans prix aberrant", "apres_retrait_prix_aberrants")]
+          (f"Dans les {projet.villes_texte}", "apres_retrait_hors_zone"), ("Sans prix aberrant", "apres_retrait_prix_aberrants")]
 etapes = [(lib, j[k]) for lib, k in etapes if k in j]
 if etapes:
     col_g, col_d = st.columns([1.3, 1], gap="large")
@@ -74,9 +85,9 @@ if etapes:
                 "- **Doublons** : une annonce peut apparaître dans plusieurs listes (ville et code postal) ; clé = numéro MLS, "
                 "à défaut l'URL de la fiche.\n"
                 "- **Hors champ** : parcelles (« Apn », surface en acres) et annonces sans prix.\n"
-                "- **Hors zone** : annonces mises en avant situées hors des six villes.\n"
-                "- **Prix aberrants** : prix < 100 000 $ ou prix/sq ft hors de 100 à 2 000 $ (loyers mensuels, erreurs de saisie). "
-                "La plus forte valeur écartée atteignait 4 375 $/sq ft, 3,5 fois la suivante."
+                f"- **Hors zone** : annonces mises en avant situées hors des {projet.villes_texte}.\n"
+                "- **Prix aberrants** : prix < 100 000 $ ou prix/sq ft hors de 100 à 2 000 $ (loyers mensuels, erreurs de saisie)."
+                + record_prix_sqft()
             )
 
 if projet.stats_collecte:
