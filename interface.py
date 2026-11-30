@@ -1,7 +1,4 @@
 """Éléments d'interface partagés : style, chargement des fichiers, formats français, calculs et graphiques Plotly.
-
-Même organisation que l'application du projet Web Mining (IMDB), avec une palette « émeraude et ambre » : bandeau de titre,
-cartes d'indicateurs colorées, cartes blanches à liseré et commentaire repliable en bas de chaque page.
 """
 from __future__ import annotations
 
@@ -16,11 +13,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # --- Paramètres à adapter ---------------------------------------------------------------------------
-MEMBRES = [  # (nom, rôle, initiales, couleur de l'avatar) : ajouter les autres membres du groupe si besoin
+MEMBRES = [
     ("NGANONGO Juste Adji", "", "NJ", "#065F46"),
 ]
-ENCADRANT = "Dr TCHAGNA"   # laisser "" pour ne pas l'afficher
-COURS = "Web Mining"
+ENCADRANT = "Dr TCHAGNA"
+COURS = "Web Scrapping"
 DATE_PROJET = "novembre 2026"
 
 # --- Charte ----------------------------------------------------------------------------------------
