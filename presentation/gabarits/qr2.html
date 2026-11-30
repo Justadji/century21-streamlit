@@ -1,0 +1,10 @@
+<section id="qr2" class="alt" style="gap:36px">
+<div class="tete"><p class="surtitre">ANNEXE · QUESTIONS PROBABLES 2/3</p><h2>Sur le modèle</h2></div>
+<div class="qr">
+<div class="carte"><h3>Pourquoi prédire le log du prix ?</h3><p>Le prix est très asymétrique (coefficient {{ marche.asymetrie|nb(2) }}). En log, la distribution est plus symétrique et l’erreur devient relative : 10 % de trop pèse pareil sur 400 k$ ou sur 2 M$.</p></div>
+<div class="carte"><h3>Pourquoi Ridge plutôt qu’une forêt ?</h3><p>Meilleure MAPE en validation croisée ({{ modeles.mape_cv|pct }} contre {{ modeles.mape_foret|pct }}), coefficients interprétables. Le vote Ridge + forêt est proche ({{ modeles.mape_vote|pct }}) : à égalité, le plus simple.</p></div>
+<div class="carte ambre"><h3>Pourquoi grouper par immeuble ?</h3><p>Deux lots d’un même immeuble ont presque la même surface et le même prix. Les séparer entre entraînement et test gonflerait les scores.</p></div>
+<div class="carte ambre"><h3>{{ test.mape|ent }} % d’erreur, est-ce bon ?</h3><p>C’est {{ test.gain_points|ent }} points de mieux que la règle prix/sq ft ({{ test.mape_ref|pct }}), soit environ {{ ((test.mae / 1000)|round|int * 1000)|ent }} $ d’erreur moyenne : utile comme ordre de grandeur, pas comme expertise.</p></div>
+</div>
+<aside>Annexe, à n’afficher qu’en cas de question. Si on vous demande les hyperparamètres : Ridge avec alpha égal à 1, forêt de 300 arbres avec au moins 3 annonces par feuille, gradient boosting à 200 itérations et un taux d’apprentissage de 0,05. Ils n’ont pas été optimisés, c’est une des pistes d’amélioration.</aside>
+</section>

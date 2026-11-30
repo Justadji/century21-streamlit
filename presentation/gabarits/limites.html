@@ -1,0 +1,24 @@
+<section id="limites" class="alt">
+<div class="tete"><p class="surtitre">LIMITES ET PISTES</p><h2>Ce que ce travail ne dit pas encore</h2></div>
+<div class="colonnes">
+<div style="display:flex;flex-direction:column;gap:20px">
+<h3>Limites</h3>
+<ul>
+<li>Prix demandés, pas prix de vente ; {{ marche.pending|pct(0) }} d’annonces « Pending »</li>
+<li>Un instantané : collecte du {{ collecte.date }}</li>
+<li>{{ marche.ville_max }} domine ({{ marche.n_ville_max|ent }} annonces sur {{ marche.n|ent }})</li>
+<li>Étage, année, charges, parking : absents des cartes</li>
+</ul>
+</div>
+<div style="display:flex;flex-direction:column;gap:20px">
+<h3 style="color:#B45309">Pistes</h3>
+<ul>
+<li>Scraper les fiches détaillées pour enrichir les variables</li>
+<li>Répéter la collecte pour suivre les prix dans le temps</li>
+<li>Localisation plus fine : coordonnées, transports, écoles</li>
+<li>Régler les hyperparamètres par validation croisée imbriquée</li>
+</ul>
+</div>
+</div>
+<aside>Durée : 1 minute. Quelques limites à garder en tête. Ce sont des prix demandés par les vendeurs, pas des prix de vente, et {{ marche.pending|pct(0) }} des annonces sont déjà sous compromis. Les données sont un instantané, collecté le {{ collecte.date }}. {{ marche.ville_max }} représente {{ marche.part_ville_max|pct(0) }} de l’échantillon. Et des variables importantes, comme l’étage, l’année de construction ou les charges de copropriété, ne figurent pas sur les cartes de résultats. D’où les pistes : aller chercher ces informations sur les fiches détaillées, répéter la collecte dans le temps, ajouter une localisation plus fine, et régler les hyperparamètres de façon plus rigoureuse.</aside>
+</section>

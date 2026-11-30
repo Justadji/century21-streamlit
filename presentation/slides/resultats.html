@@ -1,0 +1,13 @@
+<section id="resultats" class="alt">
+<div class="tete"><p class="surtitre">RÉSULTATS EN VALIDATION CROISÉE</p><h2>Ridge l’emporte sur cinq concurrents</h2></div>
+<div class="barres">
+<div class="ligne-barre apparait" style="--i:0"><p class="nom">Ridge (retenu)</p><div class="barre" style="width:403px;background:#0B3B2E"></div><p class="valeur">14,3 %</p></div>
+<div class="ligne-barre apparait" style="--i:1"><p class="nom">Vote Ridge + forêt</p><div class="barre" style="width:417px"></div><p class="valeur">14,8 %</p></div>
+<div class="ligne-barre apparait" style="--i:2"><p class="nom">Gradient boosting</p><div class="barre" style="width:472px"></div><p class="valeur">16,7 %</p></div>
+<div class="ligne-barre apparait" style="--i:3"><p class="nom">Forêt aléatoire</p><div class="barre" style="width:476px"></div><p class="valeur">16,9 %</p></div>
+<div class="ligne-barre apparait" style="--i:4"><p class="nom">Règle prix/sq ft × surface</p><div class="barre ambre" style="width:552px"></div><p class="valeur">19,6 %</p></div>
+<div class="ligne-barre apparait" style="--i:5"><p class="nom">Prix médian</p><div class="barre ambre" style="width:1000px"></div><p class="valeur">35,5 %</p></div>
+</div>
+<p class="petit">MAPE : erreur relative moyenne entre prix prédit et prix demandé (plus bas = meilleur). En ambre : références naïves. Écart Ridge – vote : 0,5 point, sous la variation entre plis (0,74).</p>
+<aside>Durée : 1 minute 30. Voici les six modèles comparés en validation croisée, classés par erreur relative moyenne, la MAPE. Les deux références en ambre : prédire toujours le prix médian donne 35,5 % d’erreur ; la règle de l’agent immobilier descend à 19,6 %. Tous les vrais modèles font mieux. Ridge, une régression linéaire pénalisée, arrive en tête avec 14,3 %. Il faut être honnête : son avance sur le vote Ridge plus forêt n’est que de 0,5 point, moins que la variation d’un pli à l’autre, donc ces deux modèles sont proches. À performance égale, j’ai retenu le plus simple et le plus interprétable. Les modèles à base d’arbres font moins bien ; une explication possible, que je n’ai pas testée, est qu’avec 642 annonces et cinq variables, la relation est surtout linéaire en log.</aside>
+</section>

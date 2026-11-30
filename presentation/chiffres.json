@@ -1,0 +1,296 @@
+{
+ "collecte": {
+  "n_listes": 38,
+  "villes": [
+   "Santa Clara",
+   "San Jose",
+   "Sunnyvale",
+   "Cupertino",
+   "Campbell",
+   "Milpitas"
+  ],
+  "n_villes": 6,
+  "villes_texte": "six villes",
+  "villes_liste": "Santa Clara, San Jose, Sunnyvale, Cupertino, Campbell et Milpitas",
+  "n_types": 2,
+  "villes_completees": "San Jose",
+  "cartes": 1123,
+  "max_pages": 5,
+  "max_scrolls": 15,
+  "pause": 2,
+  "tronquees": [
+   {
+    "liste": "San Jose condos",
+    "phrase": "condos de San Jose",
+    "affichees": 300,
+    "annoncees": 370
+   }
+  ],
+  "date": "29 novembre 2026"
+ },
+ "nettoyage": {
+  "etapes": [
+   {
+    "nom": "Cartes extraites",
+    "n": 1123,
+    "retrait": null,
+    "largeur": 880
+   },
+   {
+    "nom": "Après dédoublonnage",
+    "n": 803,
+    "retrait": 320,
+    "largeur": 629
+   },
+   {
+    "nom": "Sans parcelle ni prix manquant",
+    "n": 803,
+    "retrait": 0,
+    "largeur": 629
+   },
+   {
+    "nom": "Dans les six villes",
+    "n": 797,
+    "retrait": 6,
+    "largeur": 625
+   },
+   {
+    "nom": "Sans prix aberrant",
+    "n": 795,
+    "retrait": 2,
+    "largeur": 623
+   }
+  ],
+  "doublons": 320,
+  "parcelles": 0,
+  "hors_zone": 6,
+  "aberrants": 2,
+  "n": 795
+ },
+ "marche": {
+  "prix_median": 799000.0,
+  "surface_median": 1257.0,
+  "surface_m2": 116.77912128000001,
+  "correlation": 0.8131904849074872,
+  "pps_median": 645.160752688172,
+  "tableau": [
+   {
+    "ville": "Cupertino",
+    "n": 16,
+    "pps": 929.9380968443329
+   },
+   {
+    "ville": "Sunnyvale",
+    "n": 62,
+    "pps": 857.6539407306005
+   },
+   {
+    "ville": "Campbell",
+    "n": 62,
+    "pps": 825.0610072051534
+   },
+   {
+    "ville": "Santa Clara",
+    "n": 62,
+    "pps": 701.1330218068535
+   },
+   {
+    "ville": "Milpitas",
+    "n": 67,
+    "pps": 672.3229959040375
+   },
+   {
+    "ville": "San Jose",
+    "n": 526,
+    "pps": 593.190850878574
+   }
+  ],
+  "chere": {
+   "ville": "Cupertino",
+   "n": 16,
+   "pps": 929.9380968443329
+  },
+  "moins_chere": {
+   "ville": "San Jose",
+   "n": 526,
+   "pps": 593.190850878574
+  },
+  "ecart_villes": 56.76878621222885,
+  "ville_max": "San Jose",
+  "n_ville_max": 526,
+  "part_ville_max": 66.16352201257861,
+  "ville_min": "Cupertino",
+  "n_ville_min": 16,
+  "condos": 483,
+  "condos_median": 650000.0,
+  "townhouses": 312,
+  "townhouses_median": 1088000.0,
+  "asymetrie": 1.3599867806186245,
+  "pending": 22.264150943396228,
+  "beds_manquants": 8,
+  "n": 795
+ },
+ "modeles": {
+  "retenu": "Ridge",
+  "retenu_brut": "Ridge",
+  "n": 6,
+  "classement": [
+   {
+    "nom": "Ridge",
+    "mape": 14.304209569750592,
+    "largeur": 403,
+    "reference": false,
+    "retenu": true
+   },
+   {
+    "nom": "Vote Ridge + forêt",
+    "mape": 14.782736392431776,
+    "largeur": 417,
+    "reference": false,
+    "retenu": false
+   },
+   {
+    "nom": "Gradient boosting",
+    "mape": 16.743883961572376,
+    "largeur": 472,
+    "reference": false,
+    "retenu": false
+   },
+   {
+    "nom": "Forêt aléatoire",
+    "mape": 16.872791873706927,
+    "largeur": 476,
+    "reference": false,
+    "retenu": false
+   },
+   {
+    "nom": "Règle prix/sq ft × surface",
+    "mape": 19.559756462703263,
+    "largeur": 552,
+    "reference": true,
+    "retenu": false
+   },
+   {
+    "nom": "Prix médian",
+    "mape": 35.450886506648416,
+    "largeur": 1000,
+    "reference": true,
+    "retenu": false
+   }
+  ],
+  "mape_cv": 14.304209569750578,
+  "mape_cv_ref": 19.55975646270328,
+  "mape_prix_median": 35.450886506648416,
+  "second": "Vote Ridge + forêt",
+  "mape_second": 14.782736392431776,
+  "ecart_second": 0.4785268226811983,
+  "ecart_type": 0.7402413530719204,
+  "mape_foret": 16.872791873706927,
+  "mape_vote": 14.782736392431776,
+  "immeubles": 699,
+  "dev": 642,
+  "test": 153
+ },
+ "test": {
+  "mape": 15.220364480035112,
+  "mape_ref": 21.340825701914785,
+  "ic_bas": 13.074716072242426,
+  "ic_haut": 17.614575374404712,
+  "sous_20": 71.24183006535948,
+  "sous_10": 43.790849673202615,
+  "r2_log": 0.7859069207597377,
+  "mae": 122339.88418195762,
+  "n": 153,
+  "masque_err": 38.87199714154765,
+  "masque_n": 17,
+  "autres_err": 12.263910397346043,
+  "autres_n": 136,
+  "petites_min": 6,
+  "petites_max": 14,
+  "gain_points": 6.120461221879673
+ },
+ "appris": {
+  "surface_10": 8.444831261540786,
+  "chambre": 2.5895923531890297,
+  "zips": [
+   {
+    "zip": "95014",
+    "ville": "Cupertino",
+    "effet": 40.87875532782314
+   },
+   {
+    "zip": "94087",
+    "ville": "Sunnyvale",
+    "effet": 32.39403186450149
+   },
+   {
+    "zip": "95112",
+    "ville": "San Jose",
+    "effet": -21.54866106734913
+   },
+   {
+    "zip": "95121",
+    "ville": "San Jose",
+    "effet": -25.373116085292324
+   }
+  ],
+  "zip_haut": {
+   "zip": "95014",
+   "ville": "Cupertino",
+   "effet": 40.87875532782314
+  },
+  "zip_bas": {
+   "zip": "95121",
+   "ville": "San Jose",
+   "effet": -25.373116085292324
+  }
+ },
+ "fourchette": {
+  "bas": 0.7904645710932042,
+  "haut": 1.2540304791538295
+ },
+ "sklearn": "1.9.1",
+ "date_collecte_iso": "2026-11-29",
+ "verifications": [
+  {
+   "ok": true,
+   "slides": "resultats, conclusion, qr2",
+   "texte": "Le modèle retenu a la meilleure MAPE de validation croisée."
+  },
+  {
+   "ok": true,
+   "slides": "appris, conclusion, qr2",
+   "texte": "Le modèle retenu est Ridge (slide d'interprétation des coefficients, « modèle simple et lisible »)."
+  },
+  {
+   "ok": true,
+   "slides": "resultats",
+   "texte": "Tous les vrais modèles font mieux que la règle prix/sq ft (« Tous les vrais modèles font mieux »)."
+  },
+  {
+   "ok": true,
+   "slides": "resultats, conclusion",
+   "texte": "Les modèles à base d'arbres font moins bien que le modèle retenu."
+  },
+  {
+   "ok": true,
+   "slides": "test, conclusion, qr2",
+   "texte": "Le modèle retenu bat la règle prix/sq ft sur le jeu de test."
+  },
+  {
+   "ok": true,
+   "slides": "test",
+   "texte": "Les annonces à adresse masquée sont moins bien prédites que les autres."
+  },
+  {
+   "ok": true,
+   "slides": "qr2",
+   "texte": "Le vote Ridge + forêt est le deuxième modèle (« Le vote est proche »)."
+  },
+  {
+   "ok": true,
+   "slides": "appli",
+   "texte": "La capture d'écran de l'application correspond à la collecte actuelle (sinon, refaire la capture)."
+  }
+ ]
+}

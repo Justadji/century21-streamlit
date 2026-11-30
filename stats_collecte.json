@@ -340,5 +340,351 @@
     "pages": 1,
     "cartes": 2,
     "source": "site"
+  },
+  "Mountain View | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 36,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 36,
+    "source": "site"
+  },
+  "Mountain View | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 24,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 24,
+    "source": "site"
+  },
+  "Palo Alto | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 18,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 18,
+    "source": "site"
+  },
+  "Palo Alto | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Los Altos | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 12,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 12,
+    "source": "site"
+  },
+  "Los Altos | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 4,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 4,
+    "source": "site"
+  },
+  "Los Gatos | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 15,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 15,
+    "source": "site"
+  },
+  "Los Gatos | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Saratoga | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 5,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 5,
+    "source": "site"
+  },
+  "Saratoga | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Morgan Hill | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 13,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 13,
+    "source": "site"
+  },
+  "Morgan Hill | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 29,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 29,
+    "source": "site"
+  },
+  "Gilroy | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 5,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 5,
+    "source": "site"
+  },
+  "Gilroy | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 2,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 2,
+    "source": "site"
+  },
+  "Los Altos Hills | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Los Altos Hills | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Monte Sereno | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "Monte Sereno | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": null,
+    "plafond_site": false,
+    "erreur": "aucune carte \u00e0 la page 1",
+    "pages": 0,
+    "cartes": 0,
+    "source": "site"
+  },
+  "East Palo Alto | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 9,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 9,
+    "source": "site"
+  },
+  "East Palo Alto | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 3,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 3,
+    "source": "site"
+  },
+  "Menlo Park | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "Menlo Park | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 8,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 8,
+    "source": "site"
+  },
+  "Redwood City | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 27,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 27,
+    "source": "site"
+  },
+  "Redwood City | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 10,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 10,
+    "source": "site"
+  },
+  "San Carlos | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 22,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 22,
+    "source": "site"
+  },
+  "San Carlos | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 6,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 6,
+    "source": "site"
+  },
+  "Belmont | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 6,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 6,
+    "source": "site"
+  },
+  "Belmont | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 1,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 1,
+    "source": "site"
+  },
+  "Foster City | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 20,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 20,
+    "source": "site"
+  },
+  "Foster City | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 6,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 6,
+    "source": "site"
+  },
+  "San Mateo | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 69,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 69,
+    "source": "site"
+  },
+  "San Mateo | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 15,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 15,
+    "source": "site"
+  },
+  "Fremont | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 81,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 81,
+    "source": "site"
+  },
+  "Fremont | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 28,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 28,
+    "source": "site"
+  },
+  "Newark | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 22,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 22,
+    "source": "site"
+  },
+  "Newark | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 7,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 7,
+    "source": "site"
+  },
+  "Union City | condos": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 7,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 7,
+    "source": "site"
+  },
+  "Union City | townhouses": {
+    "plafond_defilement": false,
+    "plafond_pages": false,
+    "total_declare": 16,
+    "plafond_site": false,
+    "pages": 1,
+    "cartes": 16,
+    "source": "site"
   }
 }

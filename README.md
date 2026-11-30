@@ -25,5 +25,9 @@ streamlit run app.py
 Il n'est pas utilisé par l'application en ligne ; la collecte demande Chrome et Selenium en local.
 
 ## Mettre à jour après une nouvelle collecte
-Relancer le notebook, recopier les six fichiers ci-dessus, puis `git add . && git commit -m "Nouvelle collecte" && git push` :
-l'application en ligne se met à jour toute seule.
+1. Relancer le notebook : sa dernière cellule d'export (7.2) copie elle-même les six fichiers dans le dossier de l'application.
+2. En local, l'application se recharge toute seule (contrôle toutes les 20 s) : plus de redémarrage ni de recopie.
+3. En ligne : passer `PUBLIER = True` dans la cellule 7.2, ou lancer `python mettre_a_jour.py --publier`
+   (copie, puis `git add` des seuls fichiers de données, `commit` et `push`). Streamlit Community Cloud redéploie ensuite seul.
+
+Sans notebook, `python mettre_a_jour.py` seul resynchronise les fichiers depuis `notebooks/sorties_c21/`.

@@ -1,0 +1,22 @@
+<section id="marche" class="alt">
+<div class="tete"><p class="surtitre">ANALYSE DESCRIPTIVE</p><h2>La surface fixe le prix, la ville fixe le prix au pied carré</h2></div>
+<div class="colonnes" style="grid-template-columns:1fr 1.15fr">
+<div class="cartes deux" style="gap:24px">
+<div class="carte apparait" style="--i:0;padding:32px"><p class="chiffre moyen">799 k$</p><p class="petit">prix médian demandé</p></div>
+<div class="carte apparait" style="--i:1;padding:32px"><p class="chiffre moyen">1 257</p><p class="petit">sq ft de surface médiane (≈ 117 m²)</p></div>
+<div class="carte apparait" style="--i:2;padding:32px"><p class="chiffre moyen">0,81</p><p class="petit">corrélation log(surface) – log(prix)</p></div>
+<div class="carte ambre apparait" style="--i:3;padding:32px"><p class="chiffre moyen ambre">645 $</p><p class="petit">prix médian au pied carré</p></div>
+</div>
+<table>
+<tr><th style="width:44%">Ville</th><th style="width:20%;text-align:right">Annonces</th><th style="width:36%;text-align:right">Prix/sq ft médian</th></tr>
+<tr><td>Cupertino</td><td style="text-align:right">16</td><td style="text-align:right">930 $</td></tr>
+<tr><td>Sunnyvale</td><td style="text-align:right">62</td><td style="text-align:right">858 $</td></tr>
+<tr><td>Campbell</td><td style="text-align:right">62</td><td style="text-align:right">825 $</td></tr>
+<tr><td>Santa Clara</td><td style="text-align:right">62</td><td style="text-align:right">701 $</td></tr>
+<tr><td>Milpitas</td><td style="text-align:right">67</td><td style="text-align:right">672 $</td></tr>
+<tr><td>San Jose</td><td style="text-align:right">526</td><td style="text-align:right">593 $</td></tr>
+</table>
+</div>
+<p class="petit">795 annonces : 483 condos (650 k$ médian) et 312 townhouses (1,09 M$ médian). Prix asymétrique (coefficient 1,36), d’où le log du prix comme cible.</p>
+<aside>Durée : 1 minute. Ce que disent les données. Le prix médian demandé est de 799 000 dollars pour une surface médiane de 1 257 pieds carrés, environ 117 mètres carrés. La corrélation entre le log de la surface et le log du prix est de 0,81 : la surface est le premier déterminant du prix. Mais à surface égale, l’écart reste grand, et c’est la localisation qui l’explique. Regardez le tableau : le pied carré vaut 930 dollars à Cupertino contre 593 à San Jose, soit plus de 50 % d’écart. Attention, Cupertino ne compte que 16 annonces, alors que San Jose en a 526 : l’échantillon est déséquilibré. Enfin, le prix est très étiré vers les valeurs élevées, ce qui justifie de modéliser son logarithme.</aside>
+</section>

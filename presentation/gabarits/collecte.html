@@ -1,0 +1,19 @@
+<section id="collecte">
+<div class="tete"><p class="surtitre">COLLECTE</p><h2>Le site est construit en JavaScript : Selenium est nécessaire</h2></div>
+<div class="colonnes">
+<div style="display:flex;flex-direction:column;gap:24px">
+<p>Avec <b>requests</b>, le HTML reçu ne contient qu’un conteneur vide : les annonces sont ajoutées après coup par l’application React.</p>
+<ol>
+<li>Ouvrir la recherche (ville ou code postal, type de bien)</li>
+<li>Attendre l’affichage des cartes d’annonces</li>
+<li>Défiler jusqu’à ce que leur nombre se stabilise</li>
+<li>Passer à la page suivante, mettre en cache</li>
+</ol>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<p class="code">li.container-card<br>└ a.single-property-info → fiche<br>&#160;&#160;├ div.price-line → $699,988 Active<br>&#160;&#160;├ div.property-details-line<br>&#160;&#160;│&#160;&#160;→ 2 beds 2 baths 946 sq. ft.<br>&#160;&#160;├ h3.address → adresse, ville, CA, zip<br>&#160;&#160;└ div.additional-property-info<br>&#160;&#160;&#160;&#160;&#160;→ MLS#, agence</p>
+<p class="petit">Structure d’une carte d’annonce, lue avec BeautifulSoup.</p>
+</div>
+</div>
+<aside>Durée : 1 minute. Premier obstacle : avec une simple requête HTTP, on ne récupère rien, car century21.com est une application React et les annonces sont ajoutées par JavaScript après le chargement. C’est pour ça que mon DataFrame était vide au début. J’ai donc utilisé Selenium, qui pilote un vrai navigateur. Pour chaque recherche : on ouvre l’URL, on attend explicitement que les cartes apparaissent, on fait défiler la page jusqu’à ce que le nombre de cartes ne bouge plus, puis on passe à la page suivante. À droite, la structure HTML d’une carte : le prix et le statut, les chambres, salles de bain et la surface, l’adresse, puis le numéro MLS et l’agence. Point technique : les salles de bain peuvent être décimales, 2,5 par exemple, ce qu’il a fallu gérer dans l’expression régulière.</aside>
+</section>

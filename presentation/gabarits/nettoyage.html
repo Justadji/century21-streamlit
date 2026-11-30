@@ -1,0 +1,13 @@
+<section id="nettoyage">
+<div class="tete"><p class="surtitre">NETTOYAGE</p><h2>De {{ collecte.cartes|ent }} cartes à {{ nettoyage.n|ent }} annonces exploitables</h2></div>
+<div class="barres">
+{% for e in nettoyage.etapes %}<div class="ligne-barre apparait" style="--i:{{ loop.index0 }}"><p class="nom">{{ e.nom }}</p><div class="barre{{ ' pale' if loop.first else (' ambre' if loop.last else '') }}" style="width:{{ e.largeur }}px"></div><p class="valeur">{{ e.n|ent }}{% if not loop.first %} (−{{ e.retrait|ent }}){% endif %}</p></div>
+{% endfor -%}
+</div>
+<div class="cartes" style="margin-top:16px">
+<div class="carte"><h3>Doublons</h3><p>Clé : numéro MLS. Une annonce apparaît dans la liste de sa ville et dans celle de son code postal.</p></div>
+<div class="carte"><h3>Hors zone</h3><p>Annonces mises en avant par le site mais situées hors des {{ collecte.villes_texte }}.</p></div>
+<div class="carte ambre"><h3>Prix aberrants</h3><p>Prix &lt; 100 000 $ ou prix/sq ft hors de 100 à 2 000 $ : loyers, erreurs de saisie.</p></div>
+</div>
+<aside>Durée : 1 minute. Le nettoyage se fait en quatre étapes. La plus importante est le dédoublonnage : {{ nettoyage.doublons|ent }} cartes retirées, parce que les recherches par ville et par code postal se recouvrent. La clé est le numéro MLS, l’identifiant unique d’une annonce aux États-Unis. On retire ensuite les parcelles et les annonces sans prix ({{ 'aucune ici' if nettoyage.parcelles == 0 else nettoyage.parcelles|ent }}), puis {{ nettoyage.hors_zone|ent }} annonces hors des {{ collecte.villes_texte }}, que le site met en avant. Enfin, {{ nettoyage.aberrants|ent }} prix aberrant{{ 's' if nettoyage.aberrants > 1 }}. C’est un point que j’ai découvert en modélisant : une première version donnait une erreur de plus de 270 %, à cause d’une location à 4 399 dollars par mois mélangée aux ventes. J’ai donc fixé une règle métier : moins de 100 000 dollars, ou un prix au pied carré hors de 100 à 2 000 dollars, c’est écarté. On garde {{ nettoyage.n|ent }} annonces.</aside>
+</section>

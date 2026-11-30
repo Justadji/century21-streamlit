@@ -1,7 +1,4 @@
 """Éléments d'interface partagés : style, chargement des fichiers, formats français, calculs et graphiques Plotly.
-
-Même organisation que l'application du projet Web Mining (IMDB), avec une palette « émeraude et ambre » : bandeau de titre,
-cartes d'indicateurs colorées, cartes blanches à liseré et commentaire repliable en bas de chaque page.
 """
 from __future__ import annotations
 
@@ -16,11 +13,11 @@ import plotly.graph_objects as go
 import streamlit as st
 
 # --- Paramètres à adapter ---------------------------------------------------------------------------
-MEMBRES = [  # (nom, rôle, initiales, couleur de l'avatar) : ajouter les autres membres du groupe si besoin
+MEMBRES = [
     ("NGANONGO Juste Adji", "", "NJ", "#065F46"),
 ]
-ENCADRANT = "Dr TCHAGNA"   # laisser "" pour ne pas l'afficher
-COURS = "Web Mining"
+ENCADRANT = "Dr.-Ing. Aurelle TCHAGNA KOUANOU"
+COURS = "Web Scraping"
 DATE_PROJET = "novembre 2026"
 
 # --- Charte ----------------------------------------------------------------------------------------
@@ -149,28 +146,72 @@ def fr_ecart(valeur: float, decimales: int = 1) -> str:
 
 # --- Chargement -------------------------------------------------------------------------------------
 
+# Les fichiers exportés par le notebook. Ils sont cherchés dans le dossier de l'application puis dans
+# notebooks/sorties_c21/ : la version la plus récente est utilisée, sans recopie manuelle.
+FICHIERS_DONNEES = ("modele_prix.joblib", "c21_nettoye.csv", "c21_brut.csv", "predictions_test.csv",
+                    "manifest.json", "stats_collecte.json")
+DOSSIERS_DONNEES = (DOSSIER, DOSSIER / "sorties_c21", DOSSIER / "notebooks" / "sorties_c21")
+# Un fichier d'un autre dossier ne l'emporte que s'il est plus récent de plus de 5 s : après un
+# git clone, tous les fichiers ont la même date et le dossier de l'application garde la priorité.
+MARGE_SECONDES = 5
+
+
 def chemin(nom: str) -> Path | None:
-    for p in (DOSSIER / nom, DOSSIER / "sorties_c21" / nom):
-        if p.exists():
-            return p
-    return None
+    meilleur = None
+    for dossier in DOSSIERS_DONNEES:
+        p = dossier / nom
+        if not p.exists():
+            continue
+        if meilleur is None or p.stat().st_mtime - meilleur.stat().st_mtime > MARGE_SECONDES:
+            meilleur = p
+    return meilleur
 
 
-@st.cache_resource(show_spinner="Chargement du modèle (une seule fois)…")
+def _signature(nom: str):
+    """(chemin, date de modification, taille) : change dès que le fichier est remplacé."""
+    p = chemin(nom)
+    if p is None:
+        return None
+    try:
+        st_ = p.stat()
+    except OSError:
+        return None
+    return (str(p), st_.st_mtime_ns, st_.st_size)
+
+
+def signature_donnees() -> tuple:
+    """Empreinte de tous les fichiers de données ; sert à détecter une nouvelle collecte."""
+    return tuple(_signature(nom) for nom in FICHIERS_DONNEES)
+
+
+# Les caches sont indexés par la signature du fichier : un fichier remplacé est relu tout seul.
+@st.cache_resource(show_spinner="Chargement du modèle…", max_entries=2)
+def _lire_modele(signature):
+    return joblib.load(signature[0])
+
+
+@st.cache_data(show_spinner=False, max_entries=8)
+def _lire_csv(signature):
+    return pd.read_csv(signature[0], dtype={"zip": str})
+
+
+@st.cache_data(show_spinner=False, max_entries=4)
+def _lire_json(signature):
+    return json.loads(Path(signature[0]).read_text(encoding="utf-8"))
+
+
 def _charger_modele():
-    return joblib.load(chemin("modele_prix.joblib"))
+    return _lire_modele(_signature("modele_prix.joblib"))
 
 
-@st.cache_data(show_spinner=False)
 def _charger_csv(nom: str):
-    p = chemin(nom)
-    return pd.read_csv(p, dtype={"zip": str}) if p else None
+    sig = _signature(nom)
+    return _lire_csv(sig) if sig else None
 
 
-@st.cache_data(show_spinner=False)
 def _charger_json(nom: str):
-    p = chemin(nom)
-    return json.loads(p.read_text(encoding="utf-8")) if p else None
+    sig = _signature(nom)
+    return _lire_json(sig) if sig else None
 
 
 _LETTRES = ["zéro", "une", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze",
@@ -239,10 +280,16 @@ def charger() -> Projet:
     manquants = [f for f in ("modele_prix.joblib", "c21_nettoye.csv") if chemin(f) is None]
     if manquants:
         st.error(
-            f"Fichier(s) manquant(s) : {', '.join(manquants)}. Exécuter le notebook jusqu'à la section 7.1, "
-            "puis copier ces fichiers dans le dossier de l'application.", icon=":material/error:")
+            f"Fichier(s) manquant(s) : {', '.join(manquants)}. Exécuter le notebook jusqu'à la cellule "
+            "d'export (section 7) : l'application les trouve ensuite toute seule.", icon=":material/error:")
         st.stop()
-    return Projet()
+    try:
+        return Projet()
+    except Exception as e:  # fichier peut-être en cours d'écriture : la page se relance dès qu'il change
+        st.info("Les données ne sont pas lisibles pour l'instant (mise à jour en cours ?). "
+                "La page se rechargera automatiquement.", icon=":material/sync:")
+        st.caption(f"Détail : {type(e).__name__}: {e}")
+        st.stop()
 
 
 # --- Composants -------------------------------------------------------------------------------------

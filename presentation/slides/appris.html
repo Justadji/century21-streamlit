@@ -1,0 +1,19 @@
+<section id="appris" class="alt">
+<div class="tete"><p class="surtitre">INTERPRÉTATION</p><h2>Ce que le modèle a appris</h2></div>
+<div class="colonnes">
+<div class="carte apparait" style="--i:0"><h3>Variables numériques</h3>
+<p><b>+10 % de surface</b> → environ <b>+8,4 %</b> de prix</p>
+<p><b>Une chambre de plus</b>, à surface égale → environ <b>+2,6 %</b></p>
+<p class="petit">À surface fixée, une pièce de plus veut dire des pièces plus petites : son effet propre reste faible.</p></div>
+<div class="carte ambre apparait" style="--i:1"><h3>Codes postaux, effets extrêmes</h3>
+<table>
+<tr><th style="width:62%">Code postal</th><th style="width:38%;text-align:right">Effet</th></tr>
+<tr><td>95014 · Cupertino</td><td style="text-align:right">+40,9 %</td></tr>
+<tr><td>94087 · Sunnyvale</td><td style="text-align:right">+32,4 %</td></tr>
+<tr><td>95112 · San Jose</td><td style="text-align:right">−21,5 %</td></tr>
+<tr><td>95121 · San Jose</td><td style="text-align:right">−25,4 %</td></tr>
+</table></div>
+</div>
+<p class="petit">Coefficients du Ridge final convertis en % par exp(coefficient) − 1, à caractéristiques égales par ailleurs ; effets des codes postaux lus par rapport à leur moyenne.</p>
+<aside>Durée : 1 minute. Ridge a l’avantage d’être lisible. Côté surface : 10 % de surface en plus, c’est environ 8,4 % de prix en plus. Une chambre de plus, à surface égale, n’ajoute qu’environ 2,6 %, ce qui est logique : à surface fixe, une chambre de plus veut dire des pièces plus petites. Côté localisation, l’effet est énorme : à caractéristiques égales, le code postal 95014 de Cupertino est environ 41 % plus cher que la moyenne des codes postaux, tandis que le 95121 à San Jose est environ 25 % moins cher. Le quartier compte donc autant, voire plus, que les pièces. Ces chiffres viennent des coefficients du modèle, convertis en pourcentage.</aside>
+</section>

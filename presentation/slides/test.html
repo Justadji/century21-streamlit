@@ -1,0 +1,14 @@
+<section id="test">
+<div class="tete"><p class="surtitre">ÉVALUATION FINALE SUR LE TEST</p><h2>15,2 % d’erreur sur des immeubles jamais vus</h2></div>
+<div class="cartes quatre">
+<div class="carte apparait" style="--i:0;padding:32px"><p class="chiffre moyen">15,2 %</p><p class="petit">MAPE de Ridge, contre 21,3 % pour la règle prix/sq ft</p></div>
+<div class="carte apparait" style="--i:1;padding:32px"><p class="chiffre moyen">13,1 – 17,6</p><p class="petit">intervalle de confiance à 95 % (bootstrap), en %</p></div>
+<div class="carte apparait" style="--i:2;padding:32px"><p class="chiffre moyen">71 %</p><p class="petit">des annonces prédites à moins de 20 % près (44 % à moins de 10 %)</p></div>
+<div class="carte ambre apparait" style="--i:3;padding:32px"><p class="chiffre moyen ambre">0,79</p><p class="petit">R² sur le log du prix</p></div>
+</div>
+<div class="colonnes">
+<div class="carte"><h3>Où le modèle se trompe le plus</h3><p>Annonces à adresse masquée : <b>38,9 %</b> d’erreur moyenne (17 annonces), contre 12,3 % pour les autres (136).</p></div>
+<div class="carte ambre"><h3>Ce qu’il faut garder en tête</h3><p>Petites villes : 6 à 14 annonces de test chacune. Leur erreur moyenne est donc très incertaine.</p></div>
+</div>
+<aside>Durée : 1 minute 30. Une fois Ridge choisi, j’ai ouvert le jeu de test, une seule fois. Sur 153 annonces d’immeubles que le modèle n’a jamais vus, l’erreur relative moyenne est de 15,2 %, contre 21,3 % pour la règle prix au pied carré fois surface. L’intervalle de confiance à 95 %, obtenu par bootstrap, va de 13,1 à 17,6 %. 71 % des annonces sont prédites à moins de 20 % près. Le résultat le plus intéressant : les annonces à adresse masquée sont beaucoup moins bien prédites, 38,9 % d’erreur contre 12,3 %. Je n’ai pas vérifié pourquoi : une hypothèse est que ces annonces sont plus atypiques, mais ce n’est pas démontré, et 17 annonces, c’est peu. Enfin, les petites villes comptent très peu d’annonces de test, donc je ne tire pas de conclusion ville par ville.</aside>
+</section>

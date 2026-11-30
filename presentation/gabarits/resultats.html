@@ -1,0 +1,9 @@
+<section id="resultats" class="alt">
+<div class="tete"><p class="surtitre">RÉSULTATS EN VALIDATION CROISÉE</p><h2>{{ modeles.retenu }} l’emporte sur {{ (modeles.n - 1)|lettres }} concurrents</h2></div>
+<div class="barres">
+{% for c in modeles.classement %}<div class="ligne-barre apparait" style="--i:{{ loop.index0 }}"><p class="nom">{{ c.nom }}{{ ' (retenu)' if c.retenu }}</p><div class="barre{{ ' ambre' if c.reference }}" style="width:{{ c.largeur }}px{{ ';background:#0B3B2E' if c.retenu }}"></div><p class="valeur">{{ c.mape|pct }}</p></div>
+{% endfor -%}
+</div>
+<p class="petit">MAPE : erreur relative moyenne entre prix prédit et prix demandé (plus bas = meilleur). En ambre : références naïves. Écart {{ modeles.retenu }} – {{ 'vote' if modeles.second.startswith('Vote') else modeles.second }} : {{ modeles.ecart_second|nb }} point, {{ 'sous' if modeles.ecart_second < modeles.ecart_type else 'au-dessus de' }} la variation entre plis ({{ modeles.ecart_type|nb(2) }}).</p>
+<aside>Durée : 1 minute 30. Voici les six modèles comparés en validation croisée, classés par erreur relative moyenne, la MAPE. Les deux références en ambre : prédire toujours le prix médian donne {{ modeles.mape_prix_median|pct }} d’erreur ; la règle de l’agent immobilier descend à {{ modeles.mape_cv_ref|pct }}. Tous les vrais modèles font mieux. Ridge, une régression linéaire pénalisée, arrive en tête avec {{ modeles.mape_cv|pct }}. Il faut être honnête : son avance sur le vote Ridge plus forêt n’est que de {{ modeles.ecart_second|nb }} point, {{ 'moins' if modeles.ecart_second < modeles.ecart_type else 'plus' }} que la variation d’un pli à l’autre, donc ces deux modèles sont proches. À performance égale, j’ai retenu le plus simple et le plus interprétable. Les modèles à base d’arbres font moins bien ; une explication possible, que je n’ai pas testée, est qu’avec {{ modeles.dev|ent }} annonces et cinq variables, la relation est surtout linéaire en log.</aside>
+</section>

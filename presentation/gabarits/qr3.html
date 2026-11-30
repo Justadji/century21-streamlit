@@ -1,0 +1,10 @@
+<section id="qr3" style="gap:36px">
+<div class="tete"><p class="surtitre">ANNEXE · QUESTIONS PROBABLES 3/3</p><h2>Sur les données et l’application</h2></div>
+<div class="qr">
+<div class="carte"><h3>Et les valeurs manquantes ?</h3><p>{{ marche.beds_manquants }} annonces sans nombre de chambres (« -- » sur le site). Imputées par la médiane dans le pipeline, apprise sur les seules données d’entraînement de chaque pli.</p></div>
+<div class="carte"><h3>Pourquoi garder les annonces « Pending » ?</h3><p>Leur prix affiché reste un prix demandé. C’est une limite : le prix a pu être renégocié. Piste : comparer les scores avec et sans elles.</p></div>
+<div class="carte ambre"><h3>D’où vient la fourchette à 80 % ?</h3><p>Des 10e et 90e centiles des erreurs hors échantillon du modèle : prix prédit × {{ fourchette.bas|nb(2) }} à × {{ fourchette.haut|nb(2) }}.</p></div>
+<div class="carte ambre"><h3>L’application réentraîne-t-elle le modèle ?</h3><p>Non : elle charge le modèle exporté (scikit-learn {{ sklearn }}). Elle recalcule seulement la validation croisée pour vérifier qu’on retrouve {{ modeles.mape_cv|pct(2) }}.</p></div>
+</div>
+<aside>Annexe, à n’afficher qu’en cas de question. Pour la fourchette : les erreurs utilisées viennent d’une validation croisée groupée sur toutes les annonces, donc ce sont des erreurs sur des annonces que le modèle n’avait pas vues.</aside>
+</section>

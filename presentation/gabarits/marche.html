@@ -1,0 +1,19 @@
+<section id="marche" class="alt">
+<div class="tete"><p class="surtitre">ANALYSE DESCRIPTIVE</p><h2>La surface fixe le prix, la ville fixe le prix au pied carré</h2></div>
+<div class="colonnes" style="grid-template-columns:1fr 1.15fr">
+<div class="cartes deux" style="gap:24px">
+<div class="carte apparait" style="--i:0;padding:32px"><p class="chiffre moyen">{{ (marche.prix_median/1000)|ent }} k$</p><p class="petit">prix médian demandé</p></div>
+<div class="carte apparait" style="--i:1;padding:32px"><p class="chiffre moyen">{{ marche.surface_median|ent }}</p><p class="petit">sq ft de surface médiane (≈ {{ marche.surface_m2|ent }} m²)</p></div>
+<div class="carte apparait" style="--i:2;padding:32px"><p class="chiffre moyen">{{ marche.correlation|nb(2) }}</p><p class="petit">corrélation log(surface) – log(prix)</p></div>
+<div class="carte ambre apparait" style="--i:3;padding:32px"><p class="chiffre moyen ambre">{{ marche.pps_median|ent }} $</p><p class="petit">prix médian au pied carré</p></div>
+</div>
+<table>
+<tr><th style="width:44%">Ville</th><th style="width:20%;text-align:right">Annonces</th><th style="width:36%;text-align:right">Prix/sq ft médian</th></tr>
+{% for l in marche.tableau %}{% if "ellipse" in l %}<tr><td colspan="3" style="text-align:center;color:#5B6F66">… {{ l.ellipse }} autres villes …</td></tr>
+{% else %}<tr><td>{{ l.ville }}</td><td style="text-align:right">{{ l.n|ent }}</td><td style="text-align:right">{{ l.pps|ent }} $</td></tr>
+{% endif %}{% endfor -%}
+</table>
+</div>
+<p class="petit">{{ marche.n|ent }} annonces : {{ marche.condos|ent }} condos ({{ (marche.condos_median/1000)|ent }} k$ médian) et {{ marche.townhouses|ent }} townhouses ({{ (marche.townhouses_median/1e6)|nb(2) }} M$ médian). Prix asymétrique (coefficient {{ marche.asymetrie|nb(2) }}), d’où le log du prix comme cible.</p>
+<aside>Durée : 1 minute. Ce que disent les données. Le prix médian demandé est de {{ marche.prix_median|ent }} dollars pour une surface médiane de {{ marche.surface_median|ent }} pieds carrés, environ {{ marche.surface_m2|ent }} mètres carrés. La corrélation entre le log de la surface et le log du prix est de {{ marche.correlation|nb(2) }} : la surface est le premier déterminant du prix. Mais à surface égale, l’écart reste grand, et c’est la localisation qui l’explique. Regardez le tableau : le pied carré vaut {{ marche.chere.pps|ent }} dollars à {{ marche.chere.ville }} contre {{ marche.moins_chere.pps|ent }} à {{ marche.moins_chere.ville }}, soit plus de {{ ((marche.ecart_villes // 10) * 10)|int }} % d’écart. Attention, {{ marche.ville_min }} ne compte que {{ marche.n_ville_min|ent }} annonces, alors que {{ marche.ville_max }} en a {{ marche.n_ville_max|ent }} : l’échantillon est déséquilibré. Enfin, le prix est très étiré vers les valeurs élevées, ce qui justifie de modéliser son logarithme.</aside>
+</section>

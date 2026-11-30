@@ -1,0 +1,14 @@
+<section id="test">
+<div class="tete"><p class="surtitre">ÉVALUATION FINALE SUR LE TEST</p><h2>{{ test.mape|pct }} d’erreur sur des immeubles jamais vus</h2></div>
+<div class="cartes quatre">
+<div class="carte apparait" style="--i:0;padding:32px"><p class="chiffre moyen">{{ test.mape|pct }}</p><p class="petit">MAPE de {{ modeles.retenu }}, contre {{ test.mape_ref|pct }} pour la règle prix/sq ft</p></div>
+<div class="carte apparait" style="--i:1;padding:32px"><p class="chiffre moyen">{{ test.ic_bas|nb }} – {{ test.ic_haut|nb }}</p><p class="petit">intervalle de confiance à 95 % (bootstrap), en %</p></div>
+<div class="carte apparait" style="--i:2;padding:32px"><p class="chiffre moyen">{{ test.sous_20|pct(0) }}</p><p class="petit">des annonces prédites à moins de 20 % près ({{ test.sous_10|pct(0) }} à moins de 10 %)</p></div>
+<div class="carte ambre apparait" style="--i:3;padding:32px"><p class="chiffre moyen ambre">{{ test.r2_log|nb(2) }}</p><p class="petit">R² sur le log du prix</p></div>
+</div>
+<div class="colonnes">
+<div class="carte"><h3>Où le modèle se trompe le plus</h3><p>Annonces à adresse masquée : <b>{{ test.masque_err|pct }}</b> d’erreur moyenne ({{ test.masque_n }} annonces), contre {{ test.autres_err|pct }} pour les autres ({{ test.autres_n }}).</p></div>
+<div class="carte ambre"><h3>Ce qu’il faut garder en tête</h3><p>Petites villes : {{ test.petites_min }} à {{ test.petites_max }} annonces de test chacune. Leur erreur moyenne est donc très incertaine.</p></div>
+</div>
+<aside>Durée : 1 minute 30. Une fois {{ modeles.retenu }} choisi, j’ai ouvert le jeu de test, une seule fois. Sur {{ test.n }} annonces d’immeubles que le modèle n’a jamais vus, l’erreur relative moyenne est de {{ test.mape|pct }}, contre {{ test.mape_ref|pct }} pour la règle prix au pied carré fois surface. L’intervalle de confiance à 95 %, obtenu par bootstrap, va de {{ test.ic_bas|nb }} à {{ test.ic_haut|pct }}. {{ test.sous_20|pct(0) }} des annonces sont prédites à moins de 20 % près. Le résultat le plus intéressant : les annonces à adresse masquée sont beaucoup moins bien prédites, {{ test.masque_err|pct }} d’erreur contre {{ test.autres_err|pct }}. Je n’ai pas vérifié pourquoi : une hypothèse est que ces annonces sont plus atypiques, mais ce n’est pas démontré, et {{ test.masque_n }} annonces, c’est peu. Enfin, les petites villes comptent très peu d’annonces de test, donc je ne tire pas de conclusion ville par ville.</aside>
+</section>

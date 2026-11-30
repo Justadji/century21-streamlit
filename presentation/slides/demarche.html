@@ -1,0 +1,10 @@
+<section id="demarche">
+<div class="tete"><p class="surtitre">MODÉLISATION</p><h2>Une évaluation pensée pour éviter les fuites</h2></div>
+<div class="cartes">
+<div class="carte apparait" style="--i:0"><h3>Cible</h3><p><b>log(prix)</b> : distribution plus symétrique, et le modèle raisonne en écarts relatifs.</p><p class="petit">Retour en dollars par l’exponentielle.</p></div>
+<div class="carte apparait" style="--i:1"><h3>Variables</h3><p>Surface (en log), chambres, salles de bain ; code postal et type en one-hot.</p><p class="petit">Codes postaux rares regroupés, imputation par la médiane.</p></div>
+<div class="carte ambre apparait" style="--i:2"><h3>Séparation par immeuble</h3><p>Test = 20 % des 699 immeubles (153 annonces), ouvert une seule fois.</p><p class="petit">Comparaison par validation croisée à 5 plis groupés sur les 642 autres.</p></div>
+</div>
+<p style="font-size:32px;color:#0B3B2E">Pourquoi grouper ? Deux appartements d’un même immeuble ont presque la même surface et le même prix : les séparer entre entraînement et test reviendrait à montrer la réponse au modèle.</p>
+<aside>Durée : 1 minute. Avant les résultats, trois choix de méthode. La cible est le logarithme du prix : la distribution devient plus symétrique et le modèle raisonne en pourcentage d’erreur plutôt qu’en dollars. Les variables sont celles disponibles sur les cartes : surface, chambres, salles de bain, code postal et type de bien. Le point le plus important est la séparation par immeuble. Plusieurs annonces viennent du même immeuble, avec des surfaces et des prix quasi identiques. Si j’en mets une à l’entraînement et sa voisine au test, le modèle a déjà vu la réponse et le score est trop beau. J’ai donc mis de côté 20 % des immeubles comme jeu de test, ouvert une seule fois à la fin, et comparé les modèles par validation croisée groupée sur le reste. Toutes les transformations sont apprises à l’intérieur de chaque pli.</aside>
+</section>
