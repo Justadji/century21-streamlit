@@ -75,7 +75,7 @@ cartes = "".join(
     for nom, role, initiales, couleur in ui.MEMBRES
 )
 st.html(f'<div class="equipe">{cartes}</div>')
-st.html('<div class="mention">Élèves ingénieurs statisticiens économistes (ISE), classe ISE3 Data Science et Marketing</div>')
+st.html('<div class="mention">Élève ingénieur statisticien économiste (ISE), classe ISE3 Data Science et Marketing</div>')
 
 ui.commentaire(projet, [
     "**Ce qui est présenté.** La page d'accueil rappelle le titre du projet, le cadre du cours, la chaîne de traitement "
